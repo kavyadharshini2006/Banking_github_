@@ -179,3 +179,21 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# BANKGUARD private and generated files
+*.db
+*.db-journal
+*.log
+__pycache__/
+database/
+backend/database/
+outputs/raw_data.pkl
+outputs/preprocessed_data.pkl
+outputs/selected_data.pkl
+outputs/best_model.pkl
+outputs/trained_models.pkl
+
+backend/outputs/
+dashboard,py.txt
+diagnose.py
+server_log.txt
+trained_models.pkl
